@@ -30,7 +30,7 @@ On GitHub, open either HTML file, choose **Download raw file**, then open the do
 
 ### Seoul and Busan · Which café is on the way to lunch?
 
-![The seven-day trip from Seoul to Busan and two Day 6 routes from Huinnyeoul to lunch in Nampo. Having Moment is a short walk away. Thrill on the Mug takes you southeast before you head back northwest.](docs/assets/seoul-busan-route.en.png)
+[![The seven-day trip from Seoul to Busan and two Day 6 routes from Huinnyeoul to lunch in Nampo. Having Moment is a short walk away. Thrill on the Mug takes you southeast before you head back northwest.](https://github.com/user-attachments/assets/15c71c19-6d04-4c62-93d7-b3577da69285)](docs/assets/seoul-busan-route.en.png)
 
 On Day 6, getting from Huinnyeoul to lunch in Nampo takes **20–40 minutes** via Having Moment or **45–75 minutes** via Thrill on the Mug. Both estimates exclude time spent waiting in line and enjoying the view over coffee.
 
@@ -59,7 +59,7 @@ The city guide includes 90 public places, 69 travel segments, and 24 alternative
 
 ### Nordic road trip and Arctic cruise · How far today? Where do we sleep?
 
-![Counterclockwise drive around Iceland. The highlighted August 5 leg covers about 391 km. Other examples show two reservations at one hotel and an overnight gap before a flight.](docs/assets/nordic-route.en.png)
+[![Counterclockwise drive around Iceland. The highlighted August 5 leg covers about 391 km. Other examples show two reservations at one hotel and an overnight gap before a flight.](https://github.com/user-attachments/assets/35433a88-4b6d-4e05-8296-856cf5a19b93)](docs/assets/nordic-route.en.png)
 
 On July 31, two groups have separate reservations at one hotel. On August 15, everyone checks out a day before the flight. Check **36 nights** for a missing record before booking another room. All reservations in the demo are fictional.
 

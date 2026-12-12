@@ -28,7 +28,7 @@
 
 ### 首尔与釜山 · 同在影岛，哪家咖啡店更顺路？
 
-![左图为首尔经 KTX 到釜山的七日安排。右图为第六天白浅滩到南浦的两个咖啡方案，Having Moment 在附近，Thrill on the Mug 需要往东南绕行。](docs/assets/seoul-busan-route.png)
+[![左图为首尔经 KTX 到釜山的七日安排。右图为第六天白浅滩到南浦的两个咖啡方案，Having Moment 在附近，Thrill on the Mug 需要往东南绕行。](https://github.com/user-attachments/assets/884ebe17-40a5-4c69-b744-b3ead144417d)](docs/assets/seoul-busan-route.png)
 
 第 6 天从白浅滩出发，喝完咖啡去南浦吃午饭。选附近的 Having Moment，路上约 **20–40 分钟**。去东南面的 Thrill on the Mug，路上约 **45–75 分钟**。两种走法都没算排队和喝咖啡的时间。
 
@@ -57,7 +57,7 @@
 
 ### 北欧 · 今天开多远，今晚住哪儿？
 
-![冰岛逆时针环岛路线，深蓝色标出 8 月 5 日约 391 公里的路段。右侧示范同店分单、长途驾驶和住宿核对。](docs/assets/nordic-route.png)
+[![冰岛逆时针环岛路线，深蓝色标出 8 月 5 日约 391 公里的路段。右侧示范同店分单、长途驾驶和住宿核对。](https://github.com/user-attachments/assets/8144dc02-f9db-4112-a3d1-afd1d2537bd1)](docs/assets/nordic-route.png)
 
 7 月 31 日，同一家旅馆有两张房单。8 月 15 日退房，16 日才飞。打开「逐晚核对」，看看 **36 晚中哪一晚还缺记录**。预订均为模拟，缺记录时先找订单，再决定是否需要补订。
 
