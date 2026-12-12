@@ -1,2 +1,96 @@
-# trip-planner-with-offline-maps
-Know where you're going before you get there. An AI travel planning skill that gives you the big picture of your journey, from connecting favorite cafés and attractions to planning road trips, tracking daily mileage, and keeping every booking at your fingertips. Works offline.
+# Trip Planner with Offline Maps
+
+**简体中文** · [English](README.en.md)
+
+**把想去的地方放到一张地图上，先看全程，再看每天怎么走。**
+
+第一次去一座城市，我看攻略时最常想的是「这家店我也想去」。等到真正开始排行程，问题就变成了「这家店放在哪一天最顺路？」
+
+我希望出发前合上攻略，脑子里还能留下一张地图。哪天逛城北，哪天要过江，从美术馆出来去吃晚饭，会不会正好经过那家想去的咖啡店？记住了每天的大方向，哪怕临时碰上闭馆或排队，也知道接下来可以去哪儿。
+
+给妈妈和她的朋友做长途旅行攻略时，我考虑的还有几件事。今天沿着海岸往哪边开？要开多少公里？到了酒店，几个人的房间是不是都订好了？我希望同行的人点开当天的行程，就能把要给前台看的订单找齐。
+
+这个 Skill 把收藏的地点、已经订好的交通和每晚的住处放进同一份交互式 HTML 攻略。做计划时在地图上看哪些地方顺路，出发后在手机上按天查看路线和订单。地图和日程可以离线打开。
+
+[使用方法](#使用方法)　·　[阅读 Skill 说明](trip-planner-with-offline-maps/SKILL.md)　·　[两个示例的首页](docs/index.html)
+
+| 下载示例 | 可以试一试 |
+| --- | --- |
+| [首尔与釜山 · 7 天](docs/seoul-busan-demo.html) | 换一家咖啡店，看午餐前要多绕多少路。 |
+| [北欧邮轮与自驾 · 37 天](docs/nordic-itinerary-demo.html) | 看冰岛环线、查当天车程、调出两张房单，再找出缺住宿记录的那一晚。 |
+
+在 GitHub 点开上面的 HTML 文件，选择 **Download raw file**，用浏览器打开下载好的文件。每个案例都是一份独立攻略，无须安装 Skill，也无须下载整个仓库。
+
+## 首尔与釜山 7 天｜同在影岛，哪家咖啡店更顺路？
+
+![左图为首尔经 KTX 到釜山的七日安排。右图为第六天白浅滩到南浦的两个咖啡方案，Having Moment 在附近，Thrill on the Mug 需要往东南绕行。](docs/assets/seoul-busan-route.png)
+
+第六天上午在白浅滩看海，中午要往西北去南浦吃小麦面，下午再往西去甘川文化村。想在午饭前喝杯咖啡，两家海景店都在影岛，放到这一天的路线上，差别就很清楚了。
+
+| 从白浅滩出发 | 到咖啡店 | 从店里到南浦午餐店 | 路上合计 |
+| --- | --- | --- | --- |
+| 沿街去 Having Moment | 步行 5–15 分钟 | 打车 15–25 分钟 | **20–40 分钟** |
+| 向东南绕去 Thrill on the Mug | 打车 20–30 分钟 | 打车 25–45 分钟 | **45–75 分钟** |
+
+想把下午留给甘川，就近喝杯咖啡更合适。要是特意为那扇海景窗而来，也可以多走一段，把午餐往后挪。表中时间来自示例的分段估算，不含排队和店内停留。
+
+### 在城市攻略里试一试
+
+1. **看全程。** 在「总览」看七天怎么分配，再到「地图」选择「全部地点」。这里显示两座城市的地点分布。点开蓝色数字，放大看看哪些收藏集中在同一片街区。
+2. **看一天。** 选择「Day 6 · 影岛的海与山城」，顺着虚线看早餐、海边、午餐和山城的先后顺序。点地图下方的交通耗时，可以比较步行、公共交通和打车。
+3. **试着换一站。** 依次选择「在白浅滩窗边看海」和「影岛高处的海景窗」。灰线保留当天主线，棕线标出绕去咖啡店后从哪里接回来。
+4. **找自己的兴趣点。** 在「地点」里搜索「茶院」，点击「分类定位」。也可以单独打开餐厅、咖啡与茶、景点或酒吧地图，看看哪些店正好在路上。
+
+示例含 90 个公共地点、69 段交通说明和 24 个备选方案。地图上的虚线表示游览顺序，图钉为近似位置。实时导航、订位、视频和街道详图需要联网。
+
+## 北欧 37 天｜今天开多远，今晚住哪儿？
+
+![冰岛逆时针环岛路线，深蓝色标出 8 月 5 日约 391 公里的路段。右侧示范同店分单、长途驾驶和住宿核对。](docs/assets/nordic-route.png)
+
+行程长了，只看酒店订单的数量，很难发现中间少了哪一晚。同一天可能有两张房单，一张订单也可能连住两晚。还有一段时间住在船上，当然不用每天再订酒店。于是我把订单挂到具体的日期上，再从第一晚数到最后一晚。
+
+**[下载北欧长线攻略](docs/nordic-itinerary-demo.html)** 后，可以从这四处开始。
+
+1. **看方向。** 打开「全程总览」，从哥本哈根经奥斯陆飞往斯瓦尔巴，再乘船经格陵兰到冰岛。点「看冰岛环线」，从凯夫拉维克机场出发，沿南岸向东，再经东部、北部和西部回到机场。选不同日期，地图会高亮当天的路段。
+2. **到酒店，找齐房单。** 点「看两张房单」进入 7 月 31 日。两组同行者各订一间，点任意一张就能切到另一张。再用日期菜单选 8 月 1 日，看看一套两卧室和两间房的区别。8 月 4 日是续住，仍能打开前一天的订单。
+3. **看哪天需要早点出发。** 8 月 5 日从雷恰利兹经阿克雷里到博尔嘎内斯，公路约 391 公里，纯驾驶约 5 小时 43 分。把西部的游览留给连住的第二天。8 月 10 日约开 277 公里，另有两段汽车渡轮，还要留出候船时间。
+4. **出发前，逐晚核对。** 切到「逐晚核对」，点「待核对」。示例里 8 月 15 日退房，16 日才飞，值得回头查查中间这一晚。缺记录有可能是订单还没录入，不能据此断定漏订。
+
+| 36 晚的去向 | 酒店及公寓 | 船宿 | 跨夜航班 | 待核对 |
+| --- | --- | --- | --- | --- |
+| 按夜计算，退房日不计 | 19 晚 | 14 晚 | 2 晚 | 1 晚 |
+
+**公开版只演示查订单的方法。** 16 笔住宿、6 段航班和 1 笔邮轮预订均用模拟数据展示。日期、时刻、旅客分组及房型为示例，没有嵌入真实票据或私人预订链接。私用时，可以把自己的订单和凭证关联到对应日期，方便同行者打开。
+
+## 使用方法
+
+将 [trip-planner-with-offline-maps](trip-planner-with-offline-maps/) 整个文件夹放入所用工具的 Agent Skills 目录，保留其中的 `SKILL.md`、`agents/` 和 `references/`。仓库里的 `docs/` 是公开示例，使用 Skill 时无需复制。
+
+可以直接从几条收藏、一份旧攻略或已经确定的车票和预约开始。告诉助手哪些地方一定想去、每天愿意走多久，以及哪些时间不能改。
+
+### 城市游
+
+> 请使用 $trip-planner-with-offline-maps，把我收藏的餐厅、咖啡店和景点先标在同一张地图上。按街区分配到每天，说明从哪里出发、往哪边走、在哪里结束。保留固定预约，算上等车、换乘和步行时间。遇到需要折返的地方，告诉我换到哪天更顺路。最后做成手机能离线查看地图的 HTML 攻略。
+
+### 自驾或邮轮旅行
+
+> 请使用 $trip-planner-with-offline-maps，按航班和船程划分旅行阶段。先让我看清整趟路线，再逐日列出行进方向、实际道路里程、驾驶和停靠时间、今晚住哪里。把渡轮时间单列。让同行者打开当天就能看到所有相关房单，连住的第二天也能调出订单。请逐晚核对酒店、船宿和夜航，列出缺记录或房间数量待确认的日期。哪一天太赶，请告诉我可以把哪一站挪到另一天。
+
+[Skill 说明](trip-planner-with-offline-maps/SKILL.md) 中的购物、早餐、咖啡时间等默认偏好都可以在对话中调整。[参考文档](trip-planner-with-offline-maps/references/) 还涵盖推荐来源、当地交通与支付、住宿和订单核对。
+
+## 示例与地图来源
+
+首尔与釜山七日行程以公共地点为起止点。北欧示例按 13 个自驾日估算转场里程，含 8 月 16 日暂按利勒哈默尔出发的 147 公里。当地游览、轮渡、候船与未录入的接驳另计。7 月 30 日从码头到取车点、8 月 8 日从奥斯陆到斯塔万格的交通仍待核对。营业时间、票价和班次请按实际出行日期复核。若要公开自己的攻略，记得检查页面正文、内嵌数据、住宿坐标、票据和分享链接。
+
+<details>
+<summary>地图数据、第三方许可与示例发布方式</summary>
+
+**首尔与釜山。** 离线地图从 [Protomaps Basemap](https://docs.protomaps.com/basemaps/downloads) v4.15.2 的 2026-12-11 快照提取，针对首尔、釜山及城际范围做了裁切与分级简化。地理数据来自 [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) 和 [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/)。内嵌地理数据按 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) 提供，可在 HTML 中的 `offline-geo` 数据块读取 GeoJSON。使用 WGS84 经纬度，按 Web Mercator 投影绘制。
+
+可选街道详图使用 [OpenFreeMap](https://openfreemap.org/) 的 Liberty 样式、[OpenMapTiles](https://openmaptiles.org/) 和 OpenStreetMap 数据。点击该选项后浏览器会向底图服务请求相应区域的数据。内嵌 MapLibre GL JS 5.6.2 的许可全文在示例页面「来源」中。视频只保留公开页面链接与时间点。
+
+**北欧。** 全程和分段底图使用 [Natural Earth](https://www.naturalearthdata.com/)。自驾路线由 [FOSSGIS 的 OSRM 路由服务](https://routing.openstreetmap.de/about.html) 按示例途经点估算，数据来自 [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright)。内嵌路线数据按 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) 提供。机场与港口并非同一点，航班与邮轮虚线只用于说明方向。道路轨迹做过简化，实际出发前请重新核实。
+
+**发布示例。** 将本仓库文件放到默认分支。在 **Settings → Pages** 中选择 **Deploy from a branch**，分支选择存放文件的分支，目录选择 **/docs**，保存后使用 GitHub 显示的站点地址。入口为 `docs/index.html`，保留同目录的两份 HTML 和图片目录即可同时展示两个案例。参见 [GitHub Pages 文档](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site)。
+
+</details>

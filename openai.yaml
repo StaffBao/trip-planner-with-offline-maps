@@ -1,0 +1,4 @@
+interface:
+  display_name: "旅行路线规划与离线地图"
+  short_description: "用离线地图规划每天的路线，串联顺路的店和景点，核对自驾里程与每晚住宿。"
+  default_prompt: "请使用 $trip-planner-with-offline-maps，先在地图上标出我想去的地方，再按每天的行进方向和实际交通时间安排路线，指出哪里可以少走回头路。长线旅行请列出每日自驾里程，关联每晚的住宿订单，标出缺记录的日期。最后做成带离线地图的手机 HTML 攻略。"
